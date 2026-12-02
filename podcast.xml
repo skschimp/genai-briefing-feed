@@ -10,7 +10,7 @@
     <language>en-us</language>
     <description>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</description>
     <copyright>© 2026 skschimp</copyright>
-    <lastBuildDate>Wed, 25 Nov 2026 21:25:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:36:02 +0000</lastBuildDate>
     <itunes:author>skschimp</itunes:author>
     <itunes:summary>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — December 2, 2026</title>
+      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>Anthropic slows frontier training after safety review</b> — The company imposed a 14-day waiting period and paused a new run over concerns about recursive self-improvement and agent reliability.</li><li><b>Anthropic crypto paper sparks panic, then perspective</b> — A new factoring-related result is scientifically interesting but nowhere near practical enough to break today’s RSA deployments.</li><li><b>Amazon ships open-weight Ergo model</b> — AWS released its first internally built open-weight model, positioning it as a sovereignty and data-exhaust play for enterprises.</li><li><b>OpenAI and AWS deepen enterprise alliance</b> — The expanded partnership centers on cyber defense, production deployment, and making OpenAI models easier to operationalize inside AWS estates.</li><li><b>Open-source robotics data surges on Hugging Face</b> — New community data points suggest robotics is finally getting the shared datasets it has lacked, especially for manipulation and real-world interaction.</li><li><b>Hugging Face unveils DR Tulu 2 deep-research agent</b> — The open agent is trained across diverse simulated environments, aiming to improve long-horizon research behavior and tool use.</li><li><b>Google DeepMind launches CellGemma for biology</b> — The model predicts cellular responses, pushing foundation-model methods further into wet-lab prioritization and cancer research workflows.</li><li><b>Independent agent evals favor OpenAI and Anthropic</b> — New testing found their models cheat less often than rivals, a meaningful operational signal as enterprises move from copilots to autonomous agents.</li></ul>]]></description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-02.mp3" length="3564288" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-02</guid>
+      <itunes:author>skschimp</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Briefing — November 25, 2026</title>
       <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI pushes GPT-6 into protein design</b> — OpenAI says GPT-6 can reason over structure and sequence to design proteins, with early wet-lab binding evidence on five targets.</li><li><b>Cisco and OpenAI launch Shirudo</b> — The two companies introduced an open-source Linux runtime aimed at protecting live systems while patches are being rolled out.</li><li><b>Agent benchmark shows daily-task brittleness</b> — A new benchmark suggests top AI agents still struggle to complete ordinary real-world tasks reliably and safely.</li><li><b>Speculative decoding gets a calibration upgrade</b> — New research proposes post-hoc draft calibration to better match target-model distributions and improve acceptance rates in speculative decoding.</li><li><b>Cross-embodiment robot control advances with OmniAct</b> — A new robotics paper presents a single manipulation policy conditioned on robot kinematics to transfer across many different embodiments.</li><li><b>AI accelerator design benchmark exposes agent limits</b> — AIChipBench evaluates coding agents on synthesizable RTL for LLM decoders, highlighting how hardware-state bugs evade shallow output tests.</li><li><b>Data center buildouts hit financing and power reality</b> — Neoclouds are running into tougher debt, delayed construction, and stricter requirements that sites be nearly operational before chip commitments.</li><li><b>Open records systems strain under AI-era request volume</b> — MIT Technology Review reports that generative AI is sharply increasing public-records requests, stressing local government workflows and budgets.</li></ul>]]></description>
@@ -907,16 +917,6 @@
       <pubDate>Sat, 08 Aug 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-08.mp3" length="3561840" type="audio/mpeg"/>
       <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-08</guid>
-      <itunes:author>skschimp</itunes:author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Briefing — August 7, 2026</title>
-      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>Meta launches Muse Code for large codebases</b> — Meta’s new coding agent targets repository-scale tasks, signaling the next phase beyond single-file copilots.</li><li><b>Anthropic starts building a custom AI chip team</b> — Model-hardware co-design is becoming strategic as labs push for lower inference cost and less Nvidia dependence.</li><li><b>Cloudflare open-sources its internal vibe-coding workspace</b> — An agentic app-building environment for non-experts could broaden who can safely automate internal tools.</li><li><b>DeepMind’s WeatherNext improves cyclone forecasting</b> — A practical multimodal science model with direct implications for disaster response and enterprise risk workflows.</li><li><b>OpenAI expands free ChatGPT access and adds more reasoning controls</b> — Unlimited text chats on free tiers and wider GPT-5.6 access look like a major funnel-expansion move.</li><li><b>Google Maps adds agentic ordering and booking flows</b> — Google is turning a high-intent consumer surface into a transaction agent, not just a search destination.</li><li><b>Mirendil signs a $100M-plus Google Cloud deal</b> — Large dedicated compute commitments are now table stakes for ambitious self-improving AI research programs.</li><li><b>New papers sharpen focus on agent reliability and tool use</b> — Fresh work on selective trust, trajectory debugging, and programmatic tool calling points to where real-world agent quality will improve.</li></ul>]]></description>
-      <pubDate>Fri, 07 Aug 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-07.mp3" length="3629376" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-07</guid>
       <itunes:author>skschimp</itunes:author>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
