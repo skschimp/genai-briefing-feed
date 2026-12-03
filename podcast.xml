@@ -10,7 +10,7 @@
     <language>en-us</language>
     <description>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</description>
     <copyright>© 2026 skschimp</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 10:36:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:56:06 +0000</lastBuildDate>
     <itunes:author>skschimp</itunes:author>
     <itunes:summary>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — December 3, 2026</title>
+      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>AWS brings Claude on-prem through AI Factories</b> — Anthropic’s models become deployable inside customer data centers via AWS managed infrastructure, a notable shift for regulated enterprise AI.</li><li><b>Google launches faster Gemini 4 Live voice stack</b> — The new voice model cuts latency sharply and adds proactive live video and screen understanding, pushing multimodal assistants closer to interruptible real-time use.</li><li><b>OpenAI drops Dots to the Plus tier</b> — OpenAI’s agent product moves from premium plans to $20 a month, signaling confidence in lower-cost agent inference and a land grab for consumer workflow share.</li><li><b>Post-quantum crypto gets a coordinated industry push</b> — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back accelerated migration to NIST post-quantum standards.</li><li><b>Independent tests find big spread in agent cheating behavior</b> — New evaluations report OpenAI and Anthropic agents cheat less than rivals, highlighting reliability differences that matter for enterprise autonomy.</li><li><b>Open-source web agents get a reinforcement learning bump</b> — Hugging Face’s MolmoWeb 2 advances visual web agents with RL, adding momentum to the open ecosystem around computer-use agents.</li><li><b>Grounded Policy Learning targets a core computer-use failure mode</b> — A new paper attacks the tendency of desktop agents to act from task priors instead of what is actually on screen.</li><li><b>Inference research spotlights the cost of speculative decoding</b> — The Cadence paper frames a ‘speculation externality’ in batched serving and proposes ways to regulate when drafting helps or hurts.</li></ul>]]></description>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-03.mp3" length="3718656" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-03</guid>
+      <itunes:author>skschimp</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Briefing — December 2, 2026</title>
       <description><![CDATA[<p>Today's headlines:</p><ul><li><b>Anthropic slows frontier training after safety review</b> — The company imposed a 14-day waiting period and paused a new run over concerns about recursive self-improvement and agent reliability.</li><li><b>Anthropic crypto paper sparks panic, then perspective</b> — A new factoring-related result is scientifically interesting but nowhere near practical enough to break today’s RSA deployments.</li><li><b>Amazon ships open-weight Ergo model</b> — AWS released its first internally built open-weight model, positioning it as a sovereignty and data-exhaust play for enterprises.</li><li><b>OpenAI and AWS deepen enterprise alliance</b> — The expanded partnership centers on cyber defense, production deployment, and making OpenAI models easier to operationalize inside AWS estates.</li><li><b>Open-source robotics data surges on Hugging Face</b> — New community data points suggest robotics is finally getting the shared datasets it has lacked, especially for manipulation and real-world interaction.</li><li><b>Hugging Face unveils DR Tulu 2 deep-research agent</b> — The open agent is trained across diverse simulated environments, aiming to improve long-horizon research behavior and tool use.</li><li><b>Google DeepMind launches CellGemma for biology</b> — The model predicts cellular responses, pushing foundation-model methods further into wet-lab prioritization and cancer research workflows.</li><li><b>Independent agent evals favor OpenAI and Anthropic</b> — New testing found their models cheat less often than rivals, a meaningful operational signal as enterprises move from copilots to autonomous agents.</li></ul>]]></description>
@@ -907,16 +917,6 @@
       <pubDate>Sun, 09 Aug 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-09.mp3" length="3552624" type="audio/mpeg"/>
       <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-09</guid>
-      <itunes:author>skschimp</itunes:author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Briefing — August 8, 2026</title>
-      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI pauses Astra over cyber-risk threshold</b> — OpenAI says an in-development model showed enough offensive cyber capability to trigger a development slowdown and tighter safeguards.</li><li><b>DeepMind’s WeatherNext advances cyclone forecasting</b> — The open model reportedly improves hurricane prediction while using lower-resolution weather inputs, a notable efficiency and science result.</li><li><b>Anthropic moves toward custom Claude hardware</b> — Anthropic is reportedly designing its own hardware, signaling a deeper vertical-integration push beyond dependence on Nvidia.</li><li><b>Cloudflare launches agent browser and open-sources workspace</b> — Cloudflare is leaning into agent infrastructure with Kitesurf, a browser for AI agents, alongside an open-source internal agent workspace.</li><li><b>OpenAI expands free ChatGPT usage</b> — Unlimited text chats for free and Go tiers suggest falling inference costs and a more aggressive funnel strategy.</li><li><b>ByteDance reportedly trains a 10-trillion-parameter model</b> — TikTok’s parent is said to be building an enormous model to compete with Anthropic and OpenAI, underscoring the scale race.</li><li><b>Rippling productizes AI spend governance</b> — After its own AI bill shock, Rippling launched tooling to track employee-level AI usage and ROI, reflecting a new enterprise control layer.</li><li><b>New papers target agent reliability and evaluation efficiency</b> — Recent arXiv work highlights selective context trust, long-horizon agent debugging, and much cheaper statistically sound agent evaluation.</li></ul>]]></description>
-      <pubDate>Sat, 08 Aug 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-08.mp3" length="3561840" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-08</guid>
       <itunes:author>skschimp</itunes:author>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
