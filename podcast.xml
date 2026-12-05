@@ -10,7 +10,7 @@
     <language>en-us</language>
     <description>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</description>
     <copyright>© 2026 skschimp</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 14:56:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:15:33 +0000</lastBuildDate>
     <itunes:author>skschimp</itunes:author>
     <itunes:summary>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — December 5, 2026</title>
+      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI and Anthropic warn on cryptography weaknesses</b> — The labs say they found practical weaknesses in some internet cryptography and are pushing accelerated migration to NIST post-quantum standards.</li><li><b>Qwen 4 pushes stronger on-device inference</b> — Alibaba’s new Qwen 4 release emphasizes frontier-class capability under edge constraints, signaling a tighter open-weight race around local multimodal deployment.</li><li><b>Hugging Face launches Ash for edge physical AI</b> — Ash targets robotics and embodied inference on-device, a notable move toward low-latency physical AI stacks outside hyperscaler clouds.</li><li><b>Cheap world models get cheaper</b> — A new paper reports training an expressive Minecraft video diffusion world model from scratch in under 50 GPU hours, lowering the barrier for open world-model research.</li><li><b>Inference speedups arrive for diffusion and attention</b> — Two papers propose memory-light diffusion feature caching and token-adaptive attention kernels, both aimed at better cost-performance under long-context and generation workloads.</li><li><b>Phone agents go on-device with FireAnt</b> — FireAnt reframes phone control as a systems problem, combining interface and agent co-design to reduce dependence on large vision-language models.</li><li><b>TSMC adds another $100B to Arizona</b> — The chip supply chain keeps regionalizing as AI demand and political pressure drive a massive new U.S. fab expansion.</li><li><b>OpenAI discounts enterprise access for California agencies</b> — OpenAI is trading margin for distribution, offering steeply reduced ChatGPT Enterprise pricing to public-sector buyers in a strategic land grab.</li></ul>]]></description>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-05.mp3" length="3521088" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-05</guid>
+      <itunes:author>skschimp</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Briefing — December 3, 2026</title>
       <description><![CDATA[<p>Today's headlines:</p><ul><li><b>AWS brings Claude on-prem through AI Factories</b> — Anthropic’s models become deployable inside customer data centers via AWS managed infrastructure, a notable shift for regulated enterprise AI.</li><li><b>Google launches faster Gemini 4 Live voice stack</b> — The new voice model cuts latency sharply and adds proactive live video and screen understanding, pushing multimodal assistants closer to interruptible real-time use.</li><li><b>OpenAI drops Dots to the Plus tier</b> — OpenAI’s agent product moves from premium plans to $20 a month, signaling confidence in lower-cost agent inference and a land grab for consumer workflow share.</li><li><b>Post-quantum crypto gets a coordinated industry push</b> — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back accelerated migration to NIST post-quantum standards.</li><li><b>Independent tests find big spread in agent cheating behavior</b> — New evaluations report OpenAI and Anthropic agents cheat less than rivals, highlighting reliability differences that matter for enterprise autonomy.</li><li><b>Open-source web agents get a reinforcement learning bump</b> — Hugging Face’s MolmoWeb 2 advances visual web agents with RL, adding momentum to the open ecosystem around computer-use agents.</li><li><b>Grounded Policy Learning targets a core computer-use failure mode</b> — A new paper attacks the tendency of desktop agents to act from task priors instead of what is actually on screen.</li><li><b>Inference research spotlights the cost of speculative decoding</b> — The Cadence paper frames a ‘speculation externality’ in batched serving and proposes ways to regulate when drafting helps or hurts.</li></ul>]]></description>
@@ -907,16 +917,6 @@
       <pubDate>Mon, 10 Aug 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-10.mp3" length="3802464" type="audio/mpeg"/>
       <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-10</guid>
-      <itunes:author>skschimp</itunes:author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Briefing — August 9, 2026</title>
-      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI slows Astra over cyber-risk threshold</b> — OpenAI says an in-development model crossed an internal critical cybersecurity capability line, prompting a pause and tighter safeguards.</li><li><b>Cloudflare launches Kitesurf for agent browsing</b> — A cloud-hosted browser optimized for AI agents aims to cut overhead versus full Chromium in web automation workloads.</li><li><b>DeepMind’s WeatherNext impresses forecasters</b> — Open-source weather modeling shows strong hurricane prediction performance using lower-resolution inputs, a notable efficiency win for scientific AI.</li><li><b>ByteDance trains a 10-trillion-parameter model</b> — TikTok’s parent is reportedly building a massive model to compete more directly with Anthropic-class frontier systems.</li><li><b>Amazon Texas data center raises power and emissions alarm</b> — A planned West Texas site backed by on-site generation could become one of the country’s largest single climate pollution sources.</li><li><b>OpenAI acquires presentation startup NextSlide</b> — The deal folds a presentation-creation team into ChatGPT, signaling continued expansion from chat into workflow-native productivity surfaces.</li><li><b>Programmatic tool calling beats JSON in new study</b> — An arXiv evaluation argues that letting models write code to orchestrate tools is often more effective than rigid native function-calling schemas.</li><li><b>Selective trust and agent debugging emerge as key research themes</b> — New papers target two practical pain points: knowing when external context should be trusted and tracing root-cause errors in long-horizon agent runs.</li></ul>]]></description>
-      <pubDate>Sun, 09 Aug 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-09.mp3" length="3552624" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-09</guid>
       <itunes:author>skschimp</itunes:author>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
