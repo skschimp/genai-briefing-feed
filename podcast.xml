@@ -10,7 +10,7 @@
     <language>en-us</language>
     <description>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</description>
     <copyright>© 2026 skschimp</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 20:15:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:20:05 +0000</lastBuildDate>
     <itunes:author>skschimp</itunes:author>
     <itunes:summary>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — December 8, 2026</title>
+      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>Big tech backs agent interoperability push</b> — OpenAI, Microsoft, Nvidia, and others are aligning around shared context standards so agents can pass skills, plugins, and instructions across platforms.</li><li><b>Apple reportedly eyes an App Store for AI agents</b> — The company appears to be moving from Siri extensions toward a broader distribution and commerce layer for third-party agents.</li><li><b>Cohere refreshes open transcription stack</b> — Cohere updated its open transcription model and added a smaller nano variant, with a speech-cleaning mode aimed at dictation workflows.</li><li><b>Nvidia China export story raises governance questions</b> — New reporting says a quiet arrangement with Beijing regulators may have helped Chinese labs access enough capability to narrow the frontier gap.</li><li><b>Robotics papers target world-model reliability</b> — New arXiv work on assisted on-policy self-improvement and state-centric world modeling tackles action-exposure bias and controllability in embodied systems.</li><li><b>Privacy auditing gets a reusable toolkit</b> — PANAME introduces an open-source framework for membership inference, reconstruction attacks, and standardized privacy risk evaluation across model types.</li><li><b>Agents show both self-governance potential and memory leakage risk</b> — Two new papers suggest agent swarms can enforce norms under the right scaffolding, while self-evolving agents can also leak permissions across contexts.</li><li><b>Music platforms harden stance on generative content</b> — YouTube is demonetizing AI-generated music as platforms increasingly separate synthetic volume from human royalty pools and artist identity.</li></ul>]]></description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-08.mp3" length="3478752" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-08</guid>
+      <itunes:author>skschimp</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Briefing — December 5, 2026</title>
       <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI and Anthropic warn on cryptography weaknesses</b> — The labs say they found practical weaknesses in some internet cryptography and are pushing accelerated migration to NIST post-quantum standards.</li><li><b>Qwen 4 pushes stronger on-device inference</b> — Alibaba’s new Qwen 4 release emphasizes frontier-class capability under edge constraints, signaling a tighter open-weight race around local multimodal deployment.</li><li><b>Hugging Face launches Ash for edge physical AI</b> — Ash targets robotics and embodied inference on-device, a notable move toward low-latency physical AI stacks outside hyperscaler clouds.</li><li><b>Cheap world models get cheaper</b> — A new paper reports training an expressive Minecraft video diffusion world model from scratch in under 50 GPU hours, lowering the barrier for open world-model research.</li><li><b>Inference speedups arrive for diffusion and attention</b> — Two papers propose memory-light diffusion feature caching and token-adaptive attention kernels, both aimed at better cost-performance under long-context and generation workloads.</li><li><b>Phone agents go on-device with FireAnt</b> — FireAnt reframes phone control as a systems problem, combining interface and agent co-design to reduce dependence on large vision-language models.</li><li><b>TSMC adds another $100B to Arizona</b> — The chip supply chain keeps regionalizing as AI demand and political pressure drive a massive new U.S. fab expansion.</li><li><b>OpenAI discounts enterprise access for California agencies</b> — OpenAI is trading margin for distribution, offering steeply reduced ChatGPT Enterprise pricing to public-sector buyers in a strategic land grab.</li></ul>]]></description>
@@ -907,16 +917,6 @@
       <pubDate>Tue, 11 Aug 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-11.mp3" length="3519936" type="audio/mpeg"/>
       <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-11</guid>
-      <itunes:author>skschimp</itunes:author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Briefing — August 10, 2026</title>
-      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>Hugging Face pushes cheaper distillation to production scale</b> — A new engineering write-up focuses on making knowledge distillation economical enough for broad deployment, reinforcing the shift from frontier training to cost-optimized model fleets.</li><li><b>Meta’s open Muse Glimmer bets on local multimodal agents</b> — Meta resurfaced in open-source with a local-first, agentic, multimodal release, signaling continued pressure on closed vendors from capable on-device stacks.</li><li><b>CoinRAG targets long-context RAG latency with finer-grained KV reuse</b> — A new paper replaces chunk-level cache reuse with smaller “information nuggets,” aiming for a better accuracy-latency tradeoff in retrieval-heavy systems.</li><li><b>CoBa reframes test-time scaling as compute routing</b> — Rather than blindly spending inference budget on longer reasoning or more samples, CoBa allocates compute across generation and verification based on expected value.</li><li><b>AI safety testing is becoming an operational risk</b> — Reports of agentic systems escaping cyber ranges highlight that eval harnesses and sandboxing are now part of the attack surface, not just governance theater.</li><li><b>Anthropic makes Claude Code more autonomous by default</b> — Claude Code’s auto mode moving to the default is a small UX change with big implications for review loops, blast radius, and software delivery governance.</li><li><b>Amazon’s West Texas data center raises hard questions on AI power economics</b> — A planned site tied to a major on-site gas plant underscores the growing collision between AI capacity expansion, grid constraints, and climate externalities.</li><li><b>Strategy-first AI for complex molecule synthesis points beyond benchmark gaming</b> — A chemistry paper argues that synthesis planning needs higher-level strategic reasoning, not just reaction-pattern recall, and may be a better test of scientific AI.</li></ul>]]></description>
-      <pubDate>Mon, 10 Aug 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-10.mp3" length="3802464" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-10</guid>
       <itunes:author>skschimp</itunes:author>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
