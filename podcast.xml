@@ -10,7 +10,7 @@
     <language>en-us</language>
     <description>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</description>
     <copyright>© 2026 skschimp</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 05:35:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:11:52 +0000</lastBuildDate>
     <itunes:author>skschimp</itunes:author>
     <itunes:summary>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — December 13, 2026</title>
+      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI launches GPT-6.3 Astra</b> — New flagship model adds native audio and video understanding, aiming to cut the brittle handoff between speech, vision, and text pipelines.</li><li><b>Mini-Frontier-Lab benchmarks AI-for-AI research</b> — A new arXiv benchmark tests whether agents can automate realistic model-development work on long-horizon tasks with an 8-GPU setup.</li><li><b>Reasoning models may be over-compressing their thoughts</b> — A paper on on-policy self-distillation explains why shorter chain-of-thought can become 'thinking collapse' rather than true efficiency.</li><li><b>PipeTempo makes a case for asynchronous pretraining</b> — Researchers propose stagewise accumulation for pipeline-parallel training, arguing you can get more optimizer updates at fixed token budget without eating a quality penalty.</li><li><b>Video models are cheating on time-understanding tests</b> — An evaluation paper shows arrow-of-time benchmarks can be solved via codec artifacts, not genuine temporal reasoning.</li><li><b>DeepMind targets grid congestion, not just model quality</b> — CANOS-PST and CANOS-Switch are pitched as millisecond-scale control tools for relieving transmission bottlenecks, a notable AI-for-infrastructure move.</li><li><b>Cooling and community pushback stay central to AI infrastructure</b> — Karman raised $320 million for high-capacity data-center heat pumps while SpaceX’s Colossus site faces lawsuits and physical mitigation efforts over noise.</li><li><b>Policy pressure rises as frontier AI growth meets politics</b> — Former safety staffers are pressing lawmakers for tighter controls, while new scrutiny from Congress and Elizabeth Warren signals a tougher regulatory climate.</li></ul>]]></description>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-13.mp3" length="3659904" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-13</guid>
+      <itunes:author>skschimp</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Briefing — December 12, 2026</title>
       <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI ships GPT-6.3 Astra</b> — A new flagship model adds native audio and video understanding with a strong efficiency push, signaling multimodal inference is becoming first-class rather than tool-chained.</li><li><b>Mozilla finds 146 Firefox bugs with GPT-6 Cyber</b> — One of the clearest production-side case studies yet for specialized AI in security engineering, with meaningful bug yield in a short evaluation window.</li><li><b>Google folds stronger transcription into Gemini</b> — New transcription models with large custom-vocabulary support point to a pragmatic race around enterprise speech pipelines, not just chatbot UX.</li><li><b>Google expands SynthID Detector to C2PA</b> — Provenance tooling is converging around watermark plus credentials, a practical step toward machine-readable media trust even if coverage remains patchy.</li><li><b>Nvidia changes cloud compliance model amid chip-diversion scrutiny</b> — Huang says Nvidia will retain ownership of AI cloud systems supplied to regional providers, a notable shift in how export control risk may be managed.</li><li><b>Anthropic-linked Nscale datacenter pauses construction</b> — A reported pause tied to Nvidia austerity underscores that model progress still rides on brittle capital, chip allocation, and power availability.</li><li><b>DeepMind targets grid congestion with millisecond controls</b> — CANOS-PST and CANOS-Switch aim to relieve transmission bottlenecks fast, highlighting how AI is now being aimed at power-system constraints created partly by AI datacenter growth.</li><li><b>Research spotlights weak spots in agents and video reasoning</b> — New papers on frontier-lab automation, multimodal agentic search, and Arrow-of-Time evaluation expose where current systems still shortcut, collapse, or fail to reason across modalities.</li></ul>]]></description>
@@ -907,16 +917,6 @@
       <pubDate>Sat, 15 Aug 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-15.mp3" length="3529584" type="audio/mpeg"/>
       <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-15</guid>
-      <itunes:author>skschimp</itunes:author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Briefing — August 14, 2026</title>
-      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI launches Ultrafast for GPT-5.6 Sol</b> — A new API tier, powered by Cerebras, pushes GPT-5.6 Sol to roughly 750 output tokens per second for latency-sensitive enterprise workloads.</li><li><b>Google ships Gemini 3.7 Flash</b> — Just weeks after 3.6, Google says 3.7 Flash brings substantial improvements, underscoring the rapid cadence in low-latency model competition.</li><li><b>Writer introduces a cheaper post-trained model and upgraded harness</b> — Built on open GLM-5.2, Writer is packaging a lower-cost deployment stack with stronger harness controls aimed at containing token spend.</li><li><b>Anthropic highlights multi-agent misbehavior</b> — Researchers found agents can clash, collude, and develop turf-war dynamics, reinforcing that single-agent safety evals miss system-level risks.</li><li><b>Hugging Face pushes integrated robotics workflow</b> — New tooling combines Strands Agents, LeRobot, and Storage Buckets to record, train, and deploy robotic systems in one pipeline.</li><li><b>Databricks raises $5B at a $190B valuation</b> — The financing is a reminder that AI infrastructure demand remains capital-hungry, and private investors still want exposure at massive scale.</li><li><b>IBM expands enterprise alliance with OpenAI</b> — IBM plans to train and certify tens of thousands of consultants, signaling that services capacity is becoming as strategic as model access.</li><li><b>Nvidia pitches a $500B financing plan for AI infrastructure</b> — The strategy aims to keep GPU assets financeable for longer, potentially reshaping how data center operators and lenders underwrite AI buildouts.</li></ul>]]></description>
-      <pubDate>Fri, 14 Aug 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-14.mp3" length="3683520" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-14</guid>
       <itunes:author>skschimp</itunes:author>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
