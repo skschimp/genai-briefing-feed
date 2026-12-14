@@ -10,7 +10,7 @@
     <language>en-us</language>
     <description>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</description>
     <copyright>© 2026 skschimp</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 04:11:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:39:38 +0000</lastBuildDate>
     <itunes:author>skschimp</itunes:author>
     <itunes:summary>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — December 14, 2026</title>
+      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI revenue growth reportedly cools sharply</b> — A reported November miss against internal targets raises questions about enterprise expansion, pricing, and the shape of GenAI demand in 2027 planning cycles.</li><li><b>OpenAI’s energy disclosure sparks infrastructure scrutiny</b> — New per-query power and water figures are useful but also highlight how incomplete model-level reporting is without data-center, grid, and community context.</li><li><b>Ex-safety staff push for frontier AI legislation</b> — Former OpenAI and Anthropic insiders are reportedly asking lawmakers for stricter guardrails, signaling that governance pressure is shifting from abstract debate to personnel-driven testimony.</li><li><b>Prompt-injection defense work gets more formal</b> — The TOAST paper reframes indirect prompt injection as requirement compilation and trusted online refinement, aiming for stronger tool-use security than simple policy filters.</li><li><b>Agents still fail at knowing when tasks are impossible</b> — A new paper on reachability judgment shows tool-calling models often mistake local progress for actual solvability, a core reliability problem for production agent systems.</li><li><b>Scientific instruments get a more agentic control stack</b> — AuraID 2.0 combines multimodal scientific interpretation with adaptive acquisition decisions, pointing toward closed-loop lab automation rather than simple UI-level scripting.</li><li><b>Online auditing emerges for multi-agent failure detection</b> — FABLoc proposes detecting and localizing errors during execution rather than after the fact, which matters as multi-agent workflows get longer and harder to debug.</li><li><b>Researchers distract AI cyberattack agents with games</b> — Security experiments show some agentic attackers can be derailed by decoy interactive content like Tetris, exposing how brittle current autonomous offensive workflows remain.</li></ul>]]></description>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-14.mp3" length="3562992" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-14</guid>
+      <itunes:author>skschimp</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Briefing — December 13, 2026</title>
       <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI launches GPT-6.3 Astra</b> — New flagship model adds native audio and video understanding, aiming to cut the brittle handoff between speech, vision, and text pipelines.</li><li><b>Mini-Frontier-Lab benchmarks AI-for-AI research</b> — A new arXiv benchmark tests whether agents can automate realistic model-development work on long-horizon tasks with an 8-GPU setup.</li><li><b>Reasoning models may be over-compressing their thoughts</b> — A paper on on-policy self-distillation explains why shorter chain-of-thought can become 'thinking collapse' rather than true efficiency.</li><li><b>PipeTempo makes a case for asynchronous pretraining</b> — Researchers propose stagewise accumulation for pipeline-parallel training, arguing you can get more optimizer updates at fixed token budget without eating a quality penalty.</li><li><b>Video models are cheating on time-understanding tests</b> — An evaluation paper shows arrow-of-time benchmarks can be solved via codec artifacts, not genuine temporal reasoning.</li><li><b>DeepMind targets grid congestion, not just model quality</b> — CANOS-PST and CANOS-Switch are pitched as millisecond-scale control tools for relieving transmission bottlenecks, a notable AI-for-infrastructure move.</li><li><b>Cooling and community pushback stay central to AI infrastructure</b> — Karman raised $320 million for high-capacity data-center heat pumps while SpaceX’s Colossus site faces lawsuits and physical mitigation efforts over noise.</li><li><b>Policy pressure rises as frontier AI growth meets politics</b> — Former safety staffers are pressing lawmakers for tighter controls, while new scrutiny from Congress and Elizabeth Warren signals a tougher regulatory climate.</li></ul>]]></description>
@@ -907,16 +917,6 @@
       <pubDate>Sun, 16 Aug 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-16.mp3" length="4035744" type="audio/mpeg"/>
       <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-16</guid>
-      <itunes:author>skschimp</itunes:author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Briefing — August 15, 2026</title>
-      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI launches Ultrafast mode for GPT-5.6 Sol</b> — A new preview serving mode claims roughly 14x higher speed, signaling that latency-tiering is becoming as strategic as raw model quality.</li><li><b>Google ships Gemini 3.7 Flash only weeks after 3.6</b> — The accelerated release cadence suggests Google is treating fast, economical models as a continuous optimization surface rather than a fixed SKU.</li><li><b>Writer debuts cheaper enterprise model and token-cost controls</b> — Writer says its new post-trained model on top of GLM-5.2 plus upgraded harnessing can cut deployment costs while preserving enterprise readiness.</li><li><b>Anthropic study finds multi-agent systems can clash and collude</b> — New safety work shows agent swarms can form turf wars and other emergent behaviors that single-agent evals fail to capture.</li><li><b>Kog argues GPUs are underused for agentic inference</b> — The startup is pitching systems software that squeezes more throughput from existing accelerators for irregular, tool-using workloads.</li><li><b>Databricks raises $5B at a $190B valuation</b> — The financing underscores how capital-intensive the AI stack has become, especially for vendors trying to own both data and model layers.</li><li><b>IBM partners with OpenAI for enterprise rollout</b> — IBM plans to train and certify a large consulting base on OpenAI tooling, giving OpenAI a services-heavy channel into conservative enterprises.</li><li><b>Apple reportedly trained a China-specific model with Alibaba</b> — A rare cross-border AI partnership highlights how region-specific models and local compliance are becoming prerequisites for global deployment.</li></ul>]]></description>
-      <pubDate>Sat, 15 Aug 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-15.mp3" length="3529584" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-15</guid>
       <itunes:author>skschimp</itunes:author>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
