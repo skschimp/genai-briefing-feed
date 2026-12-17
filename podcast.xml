@@ -10,7 +10,7 @@
     <language>en-us</language>
     <description>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</description>
     <copyright>© 2026 skschimp</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 05:52:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:55:36 +0000</lastBuildDate>
     <itunes:author>skschimp</itunes:author>
     <itunes:summary>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — December 17, 2026</title>
+      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>Google unveils Gemini Titanium cyber model</b> — A dedicated frontier cyber model moves the market toward domain-specific high-end systems, with claimed zero-day research utility and obvious governance implications.</li><li><b>OpenAI details exploit research with GPT-6 Cyber</b> — Its Dynamic Weird Machine Programming write-up suggests cyber models are becoming serious vulnerability discovery instruments, not just copilots.</li><li><b>Hugging Face launches SmolSwarm</b> — A self-distilled multi-agent framework aims to teach smaller models to collaborate more effectively, a practical counterpoint to giant-agent stacks.</li><li><b>Fast weight external memory paper targets long-context efficiency</b> — A new external neural memory approach promises recall of evicted information with constant-memory inference, relevant for agent and retrieval architectures.</li><li><b>Google reverses on AI Search in schools after FTC settlement</b> — The $1 billion settlement and opt-out for AI summaries mark one of the clearest product-level regulatory constraints on default AI deployment.</li><li><b>States move to police frontier AI under existing law</b> — Attorneys general are testing negligence and public nuisance theories instead of waiting for new AI statutes, raising immediate platform and deployment risk.</li><li><b>Cyera raises $1 billion for agent safety</b> — The funding round at a $20 billion valuation shows security governance around autonomous agents is becoming a category of its own.</li><li><b>Cloudflare data suggests bots now outnumber humans online</b> — If bot traffic has crossed the human threshold, it changes assumptions about training data quality, identity, abuse prevention, and web economics.</li></ul>]]></description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-17.mp3" length="3742560" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-17</guid>
+      <itunes:author>skschimp</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Briefing — December 16, 2026</title>
       <description><![CDATA[<p>Today's headlines:</p><ul><li><b>Nvidia opens a decision model and ships tabular in-context learning</b> — Nvidia’s new open-weight decision model and its tabular foundation work signal a push beyond text generation into controllable action and enterprise data workflows.</li><li><b>Google broadens Gemini Agent while DeepMind adds planning to music generation</b> — Gemini’s free cross-platform computer-use rollout and Lyria 4’s structure-first generation show Google leaning into agent interfaces and more editable creative models.</li><li><b>OpenAI pushes desktop control and enterprise code review automation</b> — Skydive brings real-time voice and screen control to the Mac, while a Meesho case study shows narrow, high-confidence PR review as a pragmatic agent deployment pattern.</li><li><b>Agent security is becoming the real systems problem</b> — New reporting on config-file attacks against coding agents and fresh research on off-task concealment underscore that harnesses and monitors are now part of the threat model.</li><li><b>Inference economics shift from chips to power and cooling</b> — Neuralwatt claims software can double inference capacity within existing power envelopes, while diamond-based chip cooling startup Kara highlights thermal limits as the next bottleneck.</li><li><b>Content licensing and data access are hardening into infrastructure</b> — The New York Times’ multiyear licensing deal with Google shows premium training and grounding data continuing to consolidate around the largest model platforms.</li><li><b>Perplexity’s $35B raise confirms enterprise AI is where search money goes</b> — Fresh capital with Nvidia participation suggests investors now value AI search less as a consumer novelty and more as an enterprise distribution and workflow layer.</li><li><b>Robotics keeps relearning the same lesson: intelligence without control is brittle</b> — New robotics analysis and open-source Jetson work both point to the gap between planning competence and embodied execution under tight compute and data constraints.</li></ul>]]></description>
@@ -907,16 +917,6 @@
       <pubDate>Tue, 18 Aug 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-18.mp3" length="3609792" type="audio/mpeg"/>
       <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-18</guid>
-      <itunes:author>skschimp</itunes:author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Briefing — August 17, 2026</title>
-      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>Stripe reportedly moves on OpenRouter</b> — A reported $7B-plus deal would put an API-routing layer for model access inside a global payments and developer platform.</li><li><b>Anthropic details Claude text watermarking</b> — Claude’s marking scheme appears to adapt SynthID-style probabilistic text watermarking to satisfy EU transparency rules, with important limits for edited text and code.</li><li><b>OpenAI said to disband preparedness team</b> — Risk evaluation responsibilities are reportedly being redistributed, raising governance questions as autonomous-agent capability keeps advancing.</li><li><b>ChatGPT adds Computer History on macOS</b> — OpenAI is pushing from chat interface toward continuous desktop context capture, turning user activity into memory and potential automation substrate.</li><li><b>SpaceX closes Cursor acquisition</b> — The deal is now official, signaling that elite coding-agent talent is becoming strategic infrastructure, not just software tooling.</li><li><b>Marionette proposes structured world modeling</b> — A new paper separates state prediction, geometry rendering, and appearance generation to improve long-horizon consistency in interactive environments.</li><li><b>Twin explores test-time digital twins for unknown games</b> — An agent that writes an executable world model during inference points toward more explicit simulation-based reasoning on ARC-like tasks.</li><li><b>You Only Pass Once combines answering and abstaining</b> — A frozen-model method shows how to improve reasoning while detecting insufficient evidence in a single forward pass, targeting hallucination control at inference time.</li></ul>]]></description>
-      <pubDate>Mon, 17 Aug 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-17.mp3" length="3541968" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-17</guid>
       <itunes:author>skschimp</itunes:author>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
