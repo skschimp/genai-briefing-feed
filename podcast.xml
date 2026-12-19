@@ -10,7 +10,7 @@
     <language>en-us</language>
     <description>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</description>
     <copyright>© 2026 skschimp</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 17:41:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:50:06 +0000</lastBuildDate>
     <itunes:author>skschimp</itunes:author>
     <itunes:summary>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — December 19, 2026</title>
+      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI ships full-duplex video in GPT-Live-1.2</b> — Real-time multimodal interaction moves from demo to API surface, making low-latency camera-plus-voice agents a practical architecture choice.</li><li><b>Mistral releases two open-weight small models</b> — The company is targeting the efficient end of the market, explicitly challenging Chinese open-model momentum on cost-performance.</li><li><b>Google swaps in Gemini Helium</b> — A month after Hydrogen, Google’s faster-follow model cadence highlights how aggressively labs are iterating on token efficiency and capability.</li><li><b>OpenAI details Etched inference gains</b> — The company says it rapidly optimized kernels on Etched hardware, a signal that custom inference silicon competition is getting more credible.</li><li><b>New paper warns of KV-cache thrashing in agent serving</b> — Research shows multi-turn agents can collapse cache hit rates under bursty load, causing severe latency and cost blowups in vLLM and SGLang setups.</li><li><b>Joint discrete diffusion improves parallel token generation</b> — A new CRF-based head for frozen diffusion backbones aims to recover quality at low step counts without giving up exact tractable decoding.</li><li><b>Anthropic puts up $100 million to test Claude biology ideas</b> — The company is trying to turn model-generated conjectures into lab-validated science, while exposing the bottleneck between generative ideation and experimental proof.</li><li><b>US export-control debate shifts toward chip ‘bricking’</b> — Commerce pressure on Nvidia and proposals for location-based disabling show AI infrastructure policy is moving from paper restrictions to technical enforcement.</li></ul>]]></description>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-19.mp3" length="3340512" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-19</guid>
+      <itunes:author>skschimp</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Briefing — December 18, 2026</title>
       <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI ships full-duplex live video in ChatGPT and API</b> — GPT-Live-1.2 adds real-time camera understanding while listening and speaking, pushing multimodal interaction closer to a usable ambient interface.</li><li><b>Google introduces Titanium, a dedicated frontier cyber model</b> — Google says the model helped find real zero-days, signaling a sharper move toward domain-specialized frontier systems for security workflows.</li><li><b>Mistral releases two efficient open-weight models</b> — The new small models target performance-per-watt and directly challenge Chinese open-model momentum in the compact deployment tier.</li><li><b>Anthropic funds wet-lab validation for Claude biology hypotheses</b> — A $100 million program aims to test tens of thousands of AI-generated biology conjectures, tightening the loop from model output to scientific experiment.</li><li><b>Gemini Helium replaces Gemini 4 Hydrogen</b> — Google’s rapid model refresh improves capability while using fewer tokens, underscoring how aggressively frontier vendors are optimizing inference economics.</li><li><b>Washington escalates on China chip controls with 'brickable' GPUs</b> — Commerce officials want export-controlled chips to disable themselves in banned geographies, adding a technical enforcement layer to semiconductor policy.</li><li><b>Meta’s Louisiana data center sparks AI energy backlash</b> — Power demand for a massive Meta buildout is now a live test of whether AI infrastructure expansion can outrun permitting, grid, and public-cost constraints.</li><li><b>New research highlights hidden bottlenecks in agent serving and reasoning evals</b> — Fresh arXiv papers show prefix-cache thrashing can collapse multi-turn agent throughput, while process-reward benchmarks may overstate reasoning ability.</li></ul>]]></description>
@@ -907,16 +917,6 @@
       <pubDate>Thu, 20 Aug 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-20.mp3" length="3614832" type="audio/mpeg"/>
       <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-20</guid>
-      <itunes:author>skschimp</itunes:author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Briefing — August 19, 2026</title>
-      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>OpenAI slows frontier releases after cyber-capability scare</b> — New monitoring, sandboxing, and post-training safeguards follow the Hugging Face breach and signal a more explicit capability-gating regime.</li><li><b>Anthropic’s revenue run rate hits $65B</b> — The jump suggests frontier model demand is compounding fast enough to reshape enterprise software budgets and infrastructure planning.</li><li><b>Groq pivots from chip company to neocloud</b> — Its $350 million raise underscores a broader market truth: distribution and capacity monetization are beating pure silicon stories.</li><li><b>Nvidia deepens the compute-finance stack</b> — A $1.5 billion investment tied to SoftBank-backed data center buildout shows how GPU supply, project finance, and anchor tenants are fusing into one market.</li><li><b>Etched’s valuation doubles on early cluster traction</b> — Jane Street’s deployment gives rare real-world validation for a highly specialized inference hardware bet, though scale questions remain.</li><li><b>Cursor moves beyond the editor into code hosting</b> — Launching a GitHub rival is a strategic play to own the full AI-native developer loop, from repo to agent to execution history.</li><li><b>Hugging Face researchers question how much memory agents really need</b> — The practical takeaway is that memory design is becoming an engineering optimization problem, not just a bigger-context-window problem.</li><li><b>New papers challenge self-improving agent claims and propose low-latency recurrence</b> — One line of work finds memory-based self-improving agents fragile to variance and task order, while another suggests inference-time recurrence can boost reasoning without generation latency.</li></ul>]]></description>
-      <pubDate>Wed, 19 Aug 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-19.mp3" length="3824208" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-19</guid>
       <itunes:author>skschimp</itunes:author>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
