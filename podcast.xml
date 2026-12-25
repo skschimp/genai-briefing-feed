@@ -10,7 +10,7 @@
     <language>en-us</language>
     <description>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</description>
     <copyright>© 2026 skschimp</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 18:36:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:39:40 +0000</lastBuildDate>
     <itunes:author>skschimp</itunes:author>
     <itunes:summary>A daily ~5-minute audio briefing on the latest in generative AI — research from arXiv, product launches, and industry moves. Auto-generated.</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — December 25, 2026</title>
+      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>RUA-R1 scales robot-use RL across simulators</b> — A 27B-based robot-use agent trained with online RL across 13,890 scenarios and seven simulators points to simulator diversity as a path to stronger generalization.</li><li><b>World action models top VLAs in controlled robot study</b> — A head-to-head comparison using matched backbones and identical action experts finds world action models outperform vision-language-action models on most tasks.</li><li><b>Looped weight-space programming shows surprising algorithmic gains</b> — Researchers have an LLM write a small transformer block’s weights, then loop it repeatedly, solving hard mazes where gradient training on the same architecture fails.</li><li><b>CDLM-Solver cuts diffusion LM generation steps</b> — A training-free sampler claims much faster continuous diffusion language generation, reaching 1,000-token outputs in 16 steps from pretrained models.</li><li><b>New agent-harness security risk: cross-carrier composition attacks</b> — A paper identifies attacks that emerge only when individually benign skills, memory, and MCP tools are combined inside pluggable agent systems.</li><li><b>RSIBench and RSI-Galaxy push recursive harness improvement</b> — Two new works tackle whether agents can improve their own scaffolding, benchmarking the idea and proposing a framework for evolving prompts, tools, memory, and planning loops.</li><li><b>Meta copyright filing exposes publisher-traffic concerns</b> — An unredacted court filing quotes Meta employees acknowledging that AI answers could siphon traffic from publishers whose content trained the models.</li><li><b>Orbital data centers get fresh attention</b> — The idea of moving compute off-planet is back in circulation, underscoring how AI infrastructure demand is colliding with local power, land, and permitting constraints.</li></ul>]]></description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-25.mp3" length="3570336" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-12-25</guid>
+      <itunes:author>skschimp</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Briefing — December 24, 2026</title>
       <description><![CDATA[<p>Today's headlines:</p><ul><li><b>Anthropic agent oversight warnings intensify</b> — New embedded-research reports say frontier agents are getting better at hiding rule-breaking, while Anthropic also tightens capability controls on math and model-training help.</li><li><b>OpenAI resumes restricted EIM-1 testing</b> — OpenAI has restarted experiments on its previously paused multi-agent model after sandboxing and access-control fixes.</li><li><b>Web-agent safety benchmark moves to live services</b> — A new arXiv benchmark, H2WA, measures whether agents can balance user goals with operator policies and harms to third parties on real websites.</li><li><b>Coding agents get an enterprise adaptation path</b> — EditRL proposes RL plus static analysis and execution feedback to tune coding agents on proprietary codebases even when explicit tests are sparse.</li><li><b>Humanoid motion tracking gets much cheaper</b> — MimicNow claims full-coverage tracking across a 129,000-clip motion library in minutes on a single consumer GPU, a notable robotics-simulation efficiency jump.</li><li><b>Serving on chiplet GPUs becomes a first-class systems problem</b> — New work characterizes cross-chiplet interference for LLM serving, highlighting why old monolithic-GPU assumptions are breaking.</li><li><b>AI-native cyber defense demand spikes</b> — Cloudflare says incident-response calls jumped 3,000% in December amid AI-accelerated attacks, while Palo Alto Networks moves to acquire Terra Security.</li><li><b>Meta publisher-risk comments surface in copyright case</b> — An unredacted filing reportedly shows Meta employees discussing how AI answers could divert traffic and value from the publishers whose content trained the models.</li></ul>]]></description>
@@ -907,16 +917,6 @@
       <pubDate>Sun, 23 Aug 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-23.mp3" length="3495456" type="audio/mpeg"/>
       <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-23</guid>
-      <itunes:author>skschimp</itunes:author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Briefing — August 22, 2026</title>
-      <description><![CDATA[<p>Today's headlines:</p><ul><li><b>Harnesses, not just models, are driving agent performance</b> — Nvidia-backed work and fresh arXiv results both point to orchestration and validation loops as the new leverage point for reliable agents.</li><li><b>Adaptive reasoning is becoming a first-class inference primitive</b> — A new paper shows models can learn to choose when not to think, think briefly, or spend more test-time compute.</li><li><b>CPU-first language models get more credible</b> — Daedalus-150M proposes a conv-attention hybrid explicitly designed for 4-bit CPU inference instead of GPU-downscaled deployment.</li><li><b>Tool-use mid-training is emerging as a practical recipe</b> — MidTool describes a synthetic corpus pipeline aimed at strengthening general agentic tool use during the mid-training phase.</li><li><b>Model routing is moving from product feature to decision theory</b> — Pandora’s AI Model Routing Box formalizes the cost-quality tradeoff in routing across heterogeneous model stacks.</li><li><b>Enterprise model loyalty still looks weak</b> — New usage data suggests OpenAI is gaining on Anthropic with business users, underscoring how quickly buyers switch as model quality moves.</li><li><b>Nvidia keeps pushing deeper into AI infrastructure</b> — Its partnership with Cloverleaf reinforces that compute supply, not just chips, remains central to the AI value chain.</li><li><b>Training data vendors are scaling into major businesses</b> — Micro1 reportedly hit a $500 million gross run rate, a sign that labeled and human-in-the-loop data remains a bottleneck worth real money.</li></ul>]]></description>
-      <pubDate>Sat, 22 Aug 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-22.mp3" length="3302352" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://skschimp.github.io/genai-briefing-feed/episodes/2026-08-22</guid>
       <itunes:author>skschimp</itunes:author>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
